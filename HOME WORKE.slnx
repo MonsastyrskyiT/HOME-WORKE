@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="consoleclient/consoleclient.csproj" />
+  <Project Path="SERVERCONSOLE/SERVERCONSOLE.csproj" />
+  <Project Path="serverWinFroms/serverWinFroms.csproj" />
+</Solution>
